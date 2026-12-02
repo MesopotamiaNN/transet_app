@@ -1,6 +1,6 @@
 {
-  "name": "خطوط النقل - جامعة الناجي",
-  "short_name": "نقل الناجي",
+  "name": "خطوط النقل - جامعة",
+  "short_name": "نقل جامعة الشارقة",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f0f4ff",
