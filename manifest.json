@@ -1,6 +1,6 @@
 {
-  "name": "خطوط النقل - جامعة",
-  "short_name": "نقل جامعة الشارقة",
+  "name": "النقل - جامعة الشارقة",
+  "short_name": "نقل جامعةالشارقة",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f0f4ff",
